@@ -1,0 +1,23 @@
+{
+  "remote_machine": {
+    "ip": "192.168.1.122",
+    "port": 22,
+    "username": "root",
+    "password": "root"
+    // "private_key_path": "~/.ssh/id_rsa"
+  },
+  "projects": [
+    {
+      "name": "pro1",
+      "local_path": "E:/pro1/base",
+      "remote_path": "/data/base1",
+      "base_branch": "main"
+    },
+    {
+      "name": "pro2",
+      "local_path": "E:/pro2/base",
+      "remote_path": "/data/base2",
+      "base_branch": "dev"
+    }
+  ]
+}
